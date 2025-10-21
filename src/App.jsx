@@ -15,12 +15,12 @@ function App() {
       {page}
       <img
         className="lemon-blob"
-        src="./public/lemon-blob.png"
+        src="/lemon-blob.png"
         alt="Shape of a blob colored lemon"
       ></img>
       <img
         className="baby-blob"
-        src="./public/baby-blob.png"
+        src="/baby-blob.png"
         alt="Shape of a blob with color baby"
       ></img>
     </main>
