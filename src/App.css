@@ -1,0 +1,246 @@
+#root {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+main.quizz-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  z-index: 9;
+  opacity: 100;
+  transition: opacity 1s;
+  transition-behavior: allow-discrete;
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+section.question-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: bottom;
+}
+
+h1 {
+  color: #293264;
+  margin-bottom: -0.5rem;
+  letter-spacing: 0.08rem;
+  font-family: karla, sans-serif;
+}
+
+h4 {
+  color: #293264;
+  font-weight: 400;
+  margin-bottom: 1.875rem;
+  font-family: inter, sans-serif;
+}
+
+.error {
+  color: #293264;
+  margin-bottom: 1.875rem;
+  font-family: inter, sans-serif;
+}
+
+button.start-btn {
+  width: 12rem;
+  height: 3.25rem;
+  border-style: none;
+  border-radius: 1rem;
+  background-color: #4d5b9e;
+  color: #f5f7fb;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inter, sans-serif;
+  cursor: pointer;
+}
+
+section.question-container {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: solid 1px #dbdef0;
+}
+
+h4.question {
+  max-width: 31.25rem;
+  font-family: karla, sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 0.95rem;
+  text-align: left;
+}
+
+.answers-list {
+  max-width: 31.25rem;
+  display: flex;
+  justify-content: left;
+  gap: 0.9rem;
+}
+
+button.answer {
+  height: auto;
+  min-height: 1.3rem;
+  min-width: 4.125rem;
+  border: solid 0.5px #4d5b9e;
+  border-radius: 0.5rem;
+  font-family: inter, sans-serif;
+  font-size: 0.64rem;
+  font-weight: 500;
+  color: #293264;
+  padding: 0.1875rem 0.6rem;
+  white-space: normal;
+  word-wrap: break-word;
+  background-color: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+button.answer:hover {
+  background-color: #d6dbf5;
+  border-color: #d6dbf5;
+}
+button.answer:focus,
+button.answer:focus-visible {
+  background-color: #d6dbf5;
+  border-color: #4d5b9e;
+}
+
+button.selected {
+  background-color: #d6dbf5;
+  border-color: #4d5b9e;
+}
+
+button.right {
+  background-color: #94d7a2;
+  border-color: #94d7a2;
+  cursor: default;
+}
+
+button.wrong {
+  background-color: #f8bcbc;
+  border-color: #f8bcbc;
+  opacity: 60%;
+  cursor: default;
+}
+
+button.corrected {
+  background-color: #94d7a2;
+  border-color: #94d7a2;
+  opacity: 60%;
+  cursor: default;
+}
+
+button.ended {
+  opacity: 50%;
+  cursor: default;
+}
+
+button.check-answers,
+button.retry {
+  height: 2.1875rem;
+  width: 7.5rem;
+  border-style: none;
+  border-radius: 0.625rem;
+  background-color: #4d5b9e;
+  color: #f5f7fb;
+  font-size: 0.64rem;
+  font-weight: 600;
+  font-family: inter, sans-serif;
+  margin-top: 0.3125rem;
+  cursor: pointer;
+}
+
+div.result {
+  display: flex;
+  align-items: center;
+  opacity: 100;
+  transition: opacity 2s;
+  transition-behavior: allow-discrete;
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+h5 {
+  font-family: inter, sans-serif;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #293264;
+  padding: 0 1.25rem;
+  margin-left: 0.75rem;
+}
+
+button.play-again {
+  height: 1.875rem;
+  width: 6.5rem;
+  border-style: none;
+  border-radius: 0.625rem;
+  background-color: #4d5b9e;
+  color: #f5f7fb;
+  font-size: 0.64rem;
+  font-weight: 600;
+  font-family: inter, sans-serif;
+  margin-top: 0.375;
+  cursor: pointer;
+}
+
+img.lemon-blob {
+  position: absolute;
+  width: 18.56rem;
+  height: 14.69rem;
+  right: 0;
+  top: 0;
+}
+
+img.baby-blob {
+  position: absolute;
+  width: 25%;
+  height: 25%;
+  left: 0;
+  bottom: 0;
+}
+
+@media (max-width: 425px) {
+  html {
+    font-size: 15px;
+  }
+
+  button.answer {
+    min-width: 3rem;
+  }
+}
+
+@media (max-width: 400px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (max-height: 725px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (max-height: 680px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (max-height: 620px) {
+  html {
+    font-size: 13.5px;
+  }
+}
